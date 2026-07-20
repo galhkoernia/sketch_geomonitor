@@ -143,7 +143,3 @@ Firmware `SoilMoisture_Characterization.ino` dan `RainSensor_Characterization.in
 
 - Nama file CSV mengikuti konvensi 8.3 pada `MPU6050.csv`, tetapi `SoilMoisture.csv` dan `RainSensor.csv` melebihi batas tersebut — bergantung pada versi ESP8266 core dan library SD yang digunakan, ini berpotensi gagal pada module SD tertentu. Jika terjadi kegagalan pembuatan file, gunakan nama pendek alternatif (mis. `MOISTURE.CSV`, `RAINSENS.CSV`).
 - Rentang accelerometer/gyroscope pada `MPU6050_Characterization.ino` (±8G, ±500°/s) adalah nilai default yang dapat disesuaikan dengan rentang kerja aktual pada objek uji.
-
-## Lisensi
-
-Belum ditentukan — tambahkan file `LICENSE` sesuai kebutuhan (mis. MIT) sebelum repository dipublikasikan.
