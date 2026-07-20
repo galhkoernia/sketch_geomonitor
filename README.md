@@ -1,6 +1,6 @@
 # Sensor Characterization Platform — ESP8266 Master Unit
 
-Platform firmware untuk karakterisasi performa sensor (akurasi, presisi, repeatability) yang digunakan dalam penelitian instrumentasi berbasis mikrokontroler. Satu **Master Unit** dipakai bergantian untuk menguji tiga sensor berbeda, dengan struktur program yang identik di seluruh firmware agar hasil karakterisasi dapat dibandingkan secara konsisten.
+Platform firmware untuk karakterisasi performa sensor yang digunakan dalam instrumentasi berbasis mikrokontroler. Satu **Master Unit** dipakai bergantian untuk menguji tiga sensor berbeda, dengan struktur program yang identik di seluruh firmware agar hasil karakterisasi dapat dibandingkan secara konsisten.
 
 ## Daftar Isi
 
